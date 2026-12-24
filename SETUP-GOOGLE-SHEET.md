@@ -1,7 +1,7 @@
 # Saving submissions to a Google Sheet
 
-The test sends each submission to a Google Sheet first. If that fails, it falls back to Web3Forms email.
-Until `SHEET_URL` in `app.js` is filled in, only Web3Forms is used.
+The test sends each submission to a Google Sheet first. If that fails, it is e-mailed through the portal (ih-mail.js).
+Until `SHEET_URL` in `app.js` is filled in, only e-mail is used.
 
 ## One-time setup (about 5 minutes)
 
